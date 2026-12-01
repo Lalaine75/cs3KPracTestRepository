@@ -1,0 +1,6 @@
+Hannah Rouella T. Tan
+
+Abstraction is all about hiding the complexities in doing one action in a code,
+when you feed your cat in a video game, you dont see the code of making the cat
+commit to doing the task, you press the button, and your cat is fed, that is
+Abstraction.
