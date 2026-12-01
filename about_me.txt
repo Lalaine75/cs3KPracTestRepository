@@ -1,0 +1,3 @@
+Febb Vendick A. Layson
+
+Abstraction is one of the pillars that makes your code private, By making the others only see what your code printed, not the code itself.
