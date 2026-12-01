@@ -1,0 +1,2 @@
+# I am Samantha B. Romero
+# Abstraction is the process of hiding unnecessary details behind a simple interface.
