@@ -1,0 +1,4 @@
+Jacey James D. Advincula
+
+Abstraction is an OOP style used to simplify codes for users to understand Ex. A driver(user) uses a steering wheel,pedals and gears
+but doesnt show the hard parts.
