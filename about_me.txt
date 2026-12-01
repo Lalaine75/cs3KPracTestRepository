@@ -1,0 +1,3 @@
+Dion Edric A. Bingco
+
+Abstraction is one of the four pillars of OOP; it is used to hide all of the complicated operations making it easier for the user to use as they don't need to know the full details on how it works.
