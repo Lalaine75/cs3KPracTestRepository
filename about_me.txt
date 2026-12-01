@@ -1,0 +1,2 @@
+Glenn Raphael S. Morga
+Abstraction is when you answer the simple or general idea of a program rather than solving it as a whole, complex problem.
