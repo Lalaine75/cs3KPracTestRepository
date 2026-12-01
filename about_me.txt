@@ -1,0 +1,3 @@
+Jesril Yonnah Marie C. Olaya
+
+Abstraction means showing only the 'important' parts of the code to the user, and hiding the actual codes for that part behind the interface that the user's can see.
