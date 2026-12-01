@@ -1,0 +1,6 @@
+Jonash Miguel Aidan Cobico
+
+
+Abstraction is a function in python where it doesn't allow sub-classes under their parent abstraction class
+to run unless it has the same functions as the parent class that has the abstract method over its functions.
+
