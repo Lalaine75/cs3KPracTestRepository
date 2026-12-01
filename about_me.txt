@@ -1,0 +1,4 @@
+Cean Jhee R. Flores
+
+Abstraction is the pillar of OOP (Object-Oriented Programming) that refers to giving the most attention on the important details
+and parts of a code while disregarding or setting aside for later the unnecessary or the minor details/parts of the code.
