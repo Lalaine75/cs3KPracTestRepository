@@ -1,0 +1,2 @@
+Christian A. Bagaindoc
+Abstraction is one of the four pillars of OOP that focuses on disregarding unnecessary information.
