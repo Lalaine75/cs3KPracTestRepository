@@ -1,0 +1,3 @@
+Sofia Jullian S. Ong
+
+Abstraction is the process of hiding complex codes within simple interfaces.
