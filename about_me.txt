@@ -1,0 +1,3 @@
+Reynaldo M. Bayot
+
+Abstraction is the practice of showing only essential codes instead of complex codes
