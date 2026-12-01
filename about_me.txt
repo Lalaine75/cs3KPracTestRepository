@@ -1,0 +1,3 @@
+Xymon Keith E. Malquisto
+
+Abstraction is when you only focus on the important features/things while ignoring unnecesary ones.
