@@ -1,0 +1,1 @@
+Abstraction is the process of putting aside otherwise useless or other coding or otherwise aspects from ur code, an example of which is disregarding favorite color in a bank account system
