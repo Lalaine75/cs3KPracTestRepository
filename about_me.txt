@@ -1,0 +1,2 @@
+Aliyah Mae P. Celajes
+Abstraction is a pillar of OOP that only focuses on the importants details and disregards the unnecessary.
